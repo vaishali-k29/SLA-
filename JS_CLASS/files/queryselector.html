@@ -1,0 +1,30 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Query selector</title>
+</head>
+<body>
+    <h1>Query Selector</h1>
+    <p class="list-items">para 1</p>
+    <p class="list-items">Para 2</p>
+    <p class="list-items">Para 3</p>
+</body>
+
+<script>
+    //query selector
+    // query selector means returns matches with the style 
+
+
+   // document.querySelectorAll('p').style.backgroundColor="red";
+    document.querySelector('p').style.backgroundColor="red";
+
+    
+    const listItems=document.querySelectorAll('.list-items');
+    for(i=0;i<listItems.length;i++){
+      listItems[i].style.fontSize="5em";
+    }
+    console.log('listItems')
+
+</script>
+</html>

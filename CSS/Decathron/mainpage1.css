@@ -1,0 +1,86 @@
+body{
+    background-color: rgb(201, 193, 193);
+    margin: 0px;
+}
+
+.sec{
+    background-color: white;
+    margin: 10px;
+}
+
+.head{
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    margin-bottom: 20px;
+    
+}
+.search {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.logo{
+    margin-left: 10px;
+}
+.searchbar{
+    width: 800px;
+    height: 35px;
+    border-radius: 8px;
+    background-color: aliceblue;
+    border: 0px;
+}
+.menubox{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    padding: 10px;
+}
+
+.menubox a{
+    text-decoration: none;
+    color: black;
+}
+
+.m{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.main{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    
+}
+.s{
+    display: flex;
+    flex-direction: column;
+    align-items:center;
+    gap: 1px;
+}
+.s h4{
+    margin-top:6px;
+}
+.main2 img{
+    width: 99%;
+    height: 250px;
+    padding: 10px;
+}
+.main3{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    
+}
+.bc{
+    background-color: white; 
+  
+}
+.bc h1{
+    margin-top: 1PX;
+    
+
+}

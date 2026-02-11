@@ -1,0 +1,86 @@
+/* Center the calculator on the screen */
+body {
+  background: #fffefe;
+  font-family: Arial, sans-serif;
+}
+
+.calculator {
+  width: 260px;
+  margin: 50px auto;
+  padding: 20px;
+  background: #222;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+}
+
+/* Display area */
+.display {
+  height: 60px;
+  background: #000;
+  color: rgb(195, 196, 195);
+  font-size: 32px;
+  text-align: right;
+  padding: 10px;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+/* Button rows */
+.row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+/* Buttons */
+button {
+  width: 55px;
+  height: 55px;
+  font-size: 20px;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+/* Number buttons */
+button.number {
+  background: #333;
+  color: white;
+}
+
+button.number:hover {
+  background: #444;
+}
+
+/* Operator buttons */
+button.operator {
+  background: #848382;
+  color: white;
+}
+
+button.operator:hover {
+  background: #848382;
+}
+
+/* AC button */
+button.clear {
+  background: #e12f26;
+  color: white;
+}
+
+button.clear:hover {
+  background: #e12f26;
+}
+
+/* Equal button */
+button.equal {
+  background: #34c759;
+  color: white;
+  flex: 1;
+}
+
+button.equal:hover {
+  background: #28a745;
+}

@@ -1,0 +1,91 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+body{
+    display: flex;
+    height: 100vh;
+    background-color: whitesmoke;
+    color: rgb(41, 40, 40);
+}
+.navbar{
+    width: 250px;
+    background-color: rgb(186, 183, 179);
+    color: rgb(41, 40, 40) ;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: fixed;
+    height: 100vh;
+    
+}
+.navbar a{
+    text-decoration: none;
+    padding: 10px;
+    display: block;
+}
+.navbar a:hover{
+    background-color: rgb(162, 162, 217) ;
+    color: rgb(240, 115, 115);
+}
+.topnav{
+    position: fixed;
+    top: 0;
+    left: 250px;
+    right: 0;
+    background-color: rgb(247, 247, 243);
+    display: flex;
+    justify-content: space-between;
+    padding: 25px;
+    z-index: 2;
+}
+.topnav button{
+    background-color: #3e81b5;
+    color: white;
+    border: none;
+    padding: 5px;
+    border-radius: 5px;
+    margin-left: 10px;
+}
+.topnav button:hover{
+    background-color: rgb(115, 60, 60);
+}
+.main{
+    margin-left: 250px; 
+    margin-top: 70px;  
+    padding: 20px;
+}
+.mc{
+    position: relative;
+    left: 25px;
+    z-index: 1;
+     
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 2fr 2fr;
+    column-gap: 50px;
+    row-gap: 20px;  
+    
+     
+}
+.card{
+    background-color: white;
+    color: black;
+    padding: 35px;
+    border-radius: 10px;
+    display: flex;
+    text-align: center;
+    flex-direction: column;
+    
+
+}
+.card img{
+    width: 100%;
+    height: 180px;
+    border-radius: 8px;
+    object-fit: cover;
+    margin-bottom: 10px;
+}

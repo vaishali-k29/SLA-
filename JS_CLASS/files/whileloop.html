@@ -1,0 +1,34 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>whileloop</title>
+</head>
+<body>
+    <h2>Product Price Calculator</h2>
+</body>
+    <script>
+    //     while loop
+    //     these two blocks will execute the code
+
+    // let a=9
+    //     while (a <20){
+    //         console.log(a)
+    //         a++
+    // }
+    
+     let sum = 0;
+     let name=" ";
+
+    while (name !== "stop") {
+      name = prompt("Enter product name (type stop to end):");
+      if (name === "stop") 
+      break;
+
+      let price = prompt("Enter price of " + name + ":");
+      sum = sum + Number(price);
+    }
+    console.log(sum)
+
+     </script>
+</html>

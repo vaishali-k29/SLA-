@@ -1,0 +1,69 @@
+<!-- OOPS:Object Oriented Programming language
+object-ex:car
+it contains properties and values
+JavaScript is a scripting language (used mainly for web development) whereas OOPS is a programming concept where everything revolves around objects (real-world entities).
+OOPS Principle:
+class and objects
+class:-
+*It is the internal datamodel reference of itself.
+*A class is a blueprint or template for creating objects.
+Rules:
+class keyword must be there
+following to that class name must be in capitalize (ex:Car)
+for one class we can able to call muliple obbjects.
+
+object:-
+*an object means reference of the class
+
+create an object inside a class
+var classname=new objectname
+
+new keyword instance of object 
+this=represents the owner of the object
+constructor function is the default function which always represents the object.
+-->
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    
+</body>
+<script>
+    // class Student{
+    //     constructor(id,name,city,email){ //default constructor function
+    //         this.id=id;
+    //         this.name=name;
+    //         this.city=city;
+    //         this.email=email;
+    //     }
+    //     display(){
+    //         console.log(`id: ${this.id}, name: ${this.name}, city: ${this.city}, email: ${this.email}`);
+    //     }
+    // }
+    //     var obj1=new Student('EC987','Vaishu','mayiladuthurai','vaishu29@gmail.com');
+    //     var obj2=new Student('EC986','Santhosh','Kumbakonam','sandy16@gmail.com');
+    //    obj1.display()
+    //    obj2.display()
+
+
+        class Employee{
+        constructor(empid,empname,email){ 
+            this.empid=empid;
+            this.empname=empname;
+            this.email=email;
+        }
+        display(){
+            console.log(`empid: ${this.empid}, empname: ${this.empname}, email: ${this.email}`);
+        }
+    }
+        var emp1=new Employee('EC987','Vaishu','mayiladuthurai','vaishu29@gmail.com');
+        var emp2=new Employee('EC986','Santhosh','Kumbakonam','sandy16@gmail.com');
+       emp1.display()
+       emp2.display()
+    
+</script>
+</html>

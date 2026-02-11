@@ -1,0 +1,27 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    function pass(){
+        var pass1=document.password.password1.value
+        var pass2=document.password.password2.value
+        if(pass1.length == pass2.length){
+            return true
+        }
+        else{
+            alert("password mismatched")
+            return false;
+        }
+    }
+</script>
+<body>
+    <form action="" name="password" method="post" onsubmit="return pass()">
+        password1 <input type="password" name="password1"><br>
+        password2 <input type="password" name="password2" ><br>
+        <button type="submit">submit</button>
+    </form>
+</body>
+</html>

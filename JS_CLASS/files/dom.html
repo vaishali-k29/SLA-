@@ -1,0 +1,84 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DOM</title>
+</head>
+<body>
+    <!-- <h1 id="head">Hello javascript</h1> -->
+     <!-- <h2 id="demo"></h2> -->
+      <!-- <p id="array"></p> -->
+       <h1> tag name zero position</h1>
+       <h1>tag name first index</h1>
+       <h1>tag name second index</h1>
+       <div id="a">
+
+       </div>
+
+</body>
+<script>
+
+    /* document:file html,XML Document
+     objects:tags and elements
+     model:layout structure of html,xml
+     dom is the platform and language neutral interface that allows programs and scripts to dynamically access and update the content, structure amd style of the document
+     
+    dom is separated into 3 types
+    core dom:standard model for all html document types
+    XML dom: standard model for xml document
+    HTML dom: standard model for html document
+    
+    interface to access content manipulate content dynamically
+    
+    HTML dom?
+    html code willl be converted into objects in script.
+
+    const person={
+    name:"santhosh",
+    age:21,
+    city:"chennai",
+    };
+    
+    it defines:
+    html element as object 
+    properties of all html elements
+    methods to access all html elements/actions
+    event for all html elements
+
+    in other words the html dom is standard for how to get,change,add or delete html
+    */
+
+    // let message=" hello javascript";
+    // document.getElementById('head').innerHTML=message;
+    //             //or
+    //let message=document.getElementById('demo')
+    //message.innerHTML="first dom element";
+
+    // let element=document.getElementById("head");
+    // //to view element tag in html
+    // console.log(element.textContent);
+    // //to add text content
+    // element.textContent += "Add me to javascript page"
+
+    //1.return helloworld  code with inner html
+    // let message=document.getElementById("demo");
+    // message.innerHTML="Hello world"
+
+    //2.add p element id name as array
+    // let message=document.getElementById("array");
+    // message.innerHTML=["vaishu","kumar"];
+
+    //3.with the help of text content insert method content
+    
+
+    let element=document.getElementByTagName('h1');
+    //element.textContent += "content added with any name"
+    //element.innerHTML = "sets or return the html content (inner )"
+    //element.style = "red";
+    //element.
+    console.log(element[0]);
+    console.log(element[1]);
+    console.log(element[2]);
+
+</script>
+</html>

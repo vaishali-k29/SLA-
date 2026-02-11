@@ -1,0 +1,148 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: rgb(244, 246, 250);
+  color: rgb(34, 34, 34);
+  line-height: 1.6;
+}
+
+.resume-container {
+  display: flex;
+  max-width: 1100px;
+  margin: 30px auto;
+  background: rgb(255, 255, 255);
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+.sidebar {
+  width: 280px;
+  background: rgb(30, 41, 59);
+  color: rgb(255, 255, 255);
+  padding: 30px 20px;
+}
+
+.profile {
+  text-align: center;
+  margin-bottom: 30px;
+}
+
+.profile img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  border: 3px solid rgb(56, 189, 248);
+  margin-bottom: 10px;
+  object-fit: cover;
+}
+
+.profile h1 {
+  font-size: 18px;
+  margin: 8px 0 3px;
+}
+
+.profile .subtitle {
+  font-size: 13px;
+  color: rgb(148, 163, 184);
+}
+
+.sidebar-section {
+  margin-top: 25px;
+}
+
+.sidebar-section h2 {
+  font-size: 14px;
+  color: rgb(56, 189, 248);
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  border-bottom: 1px solid rgb(51, 65, 85);
+  padding-bottom: 4px;
+}
+
+.sidebar-section ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-section li {
+  font-size: 13px;
+  margin: 6px 0;
+}
+
+.sidebar-section a {
+  color: rgb(56, 189, 248);
+  text-decoration: none;
+}
+
+.sidebar-section a:hover {
+  text-decoration: underline;
+}
+
+.content {
+  flex: 1;
+  padding: 30px 40px;
+}
+
+.content section {
+  margin-bottom: 30px;
+}
+
+.content h2 {
+  font-size: 18px;
+  color: rgb(37, 99, 235);
+  margin-bottom: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.content h3 {
+  font-size: 15px;
+  margin-bottom: 6px;
+  color: rgb(17, 17, 17);
+}
+
+.content p, .content li {
+  font-size: 14px;
+  text-align: justify;
+}
+
+.skills-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+  font-size: 14px;
+}
+
+.skills-table th {
+  background: rgb(68, 126, 250);
+  color: rgb(255, 255, 255);
+  text-align: left;
+  padding: 10px;
+}
+
+.skills-table td {
+  border: 1px solid rgb(229, 231, 235);
+  padding: 10px;
+  vertical-align: top;
+}
+
+.skills-table tr:nth-child(even) {
+  background: rgb(249, 250, 251);
+}
+
+.project {
+  margin-bottom: 18px;
+}
+
+@media (max-width: 768px) {
+  .resume-container {
+    flex-direction: column;
+  }
+  .sidebar {
+    width: 100%;
+    text-align: center;
+  }
+}

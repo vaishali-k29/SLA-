@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Smart Worker Hub</title>
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+  <style>
+    body { scroll-behavior: smooth; }
+    section { padding: 70px 20px; min-height: 100vh; }
+    .navbar-brand img { height: 40px; margin-right: 8px; }
+    .hero { 
+      background: linear-gradient(rgba(0,0,0,0.6),rgba(0,0,0,0.6)),
+                  url("https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1400&q=80") 
+                  no-repeat center/cover;
+      color: white;
+      display: flex; 
+      align-items: center; 
+      justify-content: center; 
+      text-align: center; 
+    }
+    .hero h1 { font-size: 3rem; font-weight: bold; }
+    .card { border-radius: 12px; }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
+  <div class="container-fluid">
+    <a class="navbar-brand d-flex align-items-center" href="#home">
+      <img src="https://cdn-icons-png.flaticon.com/512/3135/3135715.png" alt="Logo"> Smart Worker Hub
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#jobs">Job Finder</a></li>
+        <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
+        <li class="nav-item"><a class="nav-link" href="#attendance">Attendance</a></li>
+        <li class="nav-item"><a class="nav-link" href="#reminder">Work Shift</a></li>
+        <li class="nav-item"><a class="nav-link" href="#feedback">Feedback Wall</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero Section -->
+<section id="home" class="hero">
+  <div>
+    <h1>Welcome to Smart Worker Hub</h1>
+    <p class="lead">One place for Jobs • Skills • Attendance • Reminders • Feedback</p>
+    <a href="#jobs" class="btn btn-warning btn-lg mt-3">Explore</a>
+  </div>
+</section>
+
+<!-- Job Finder -->
+<section id="jobs" class="bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4"><i class="bi bi-briefcase-fill"></i> Job Finder</h2>
+    <div class="row">
+      <div class="col-md-6 mx-auto">
+        <div class="card p-4 shadow">
+          <input type="text" class="form-control mb-3" placeholder="Enter skill (e.g., electrician)">
+          <button class="btn btn-primary w-100">Search Jobs</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+  <div class="container">
+    <h2 class="text-center mb-4"><i class="bi bi-book-half"></i> Skill Learning</h2>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="card shadow">
+          <iframe width="100%" height="200" src="https://www.youtube.com/embed/k0TIgs0jkDk"></iframe>
+          <div class="card-body"><h5>Electrical Basics</h5></div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow">
+          <iframe width="100%" height="200" src="https://www.youtube.com/embed/v3F1gA7C2Jk"></iframe>
+          <div class="card-body"><h5>Plumbing Basics</h5></div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="card shadow">
+          <iframe width="100%" height="200" src="https://www.youtube.com/embed/ZXWw6T2ta0c"></iframe>
+          <div class="card-body"><h5>Construction Safety</h5></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Attendance Tracker -->
+<section id="attendance" class="bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4"><i class="bi bi-calendar-check-fill"></i> Daily Attendance</h2>
+    <div class="row">
+      <div class="col-md-6 mx-auto">
+        <div class="card p-4 shadow">
+          <form id="attendanceForm">
+            <div class="mb-3">
+              <label class="form-label">Your Name</label>
+              <input type="text" id="attName" class="form-control" required>
+            </div>
+            <button type="submit" class="btn btn-success w-100">Mark Present</button>
+          </form>
+          <div class="mt-3">
+            <h5>Attendance Records:</h5>
+            <ul id="attendanceList" class="list-group"></ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Work Shift Reminder -->
+<section id="reminder">
+  <div class="container">
+    <h2 class="text-center mb-4"><i class="bi bi-alarm-fill"></i> Work Shift Reminder</h2>
+    <div class="row">
+      <div class="col-md-6 mx-auto">
+        <div class="card p-4 shadow">
+          <form id="reminderForm">
+            <div class="mb-3">
+              <label class="form-label">Task</label>
+              <input type="text" id="taskInput" class="form-control" required>
+            </div>
+            <button type="submit" class="btn btn-primary w-100">Add Task</button>
+          </form>
+          <ul id="taskList" class="list-group mt-3"></ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Feedback Wall -->
+<section id="feedback" class="bg-light">
+  <div class="container">
+    <h2 class="text-center mb-4"><i class="bi bi-chat-dots-fill"></i> Feedback Wall</h2>
+    <div class="row">
+      <div class="col-md-6 mx-auto">
+        <div class="card p-4 shadow">
+          <form id="feedbackForm">
+            <div class="mb-3">
+              <label class="form-label">Your Feedback</label>
+              <textarea id="feedbackInput" class="form-control" rows="3" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-dark w-100">Post</button>
+          </form>
+          <div id="feedbackList" class="mt-3"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="bg-dark text-white text-center py-3">
+  &copy; 2025 Smart Worker Hub | All Rights Reserved
+</footer>
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+<!-- Custom JS -->
+<script>
+  // Attendance Tracker
+  document.getElementById("attendanceForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    let name = document.getElementById("attName").value;
+    let date = new Date().toLocaleDateString();
+    let item = document.createElement("li");
+    item.className = "list-group-item";
+    item.innerText = name + " - Present on " + date;
+    document.getElementById("attendanceList").appendChild(item);
+    document.getElementById("attName").value = "";
+  });
+
+  // Work Shift Reminder
+  document.getElementById("reminderForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    let task = document.getElementById("taskInput").value;
+    let li = document.createElement("li");
+    li.className = "list-group-item d-flex justify-content-between align-items-center";
+    li.innerHTML = task + ' <button class="btn btn-sm btn-danger">X</button>';
+    li.querySelector("button").onclick = function() { li.remove(); }
+    document.getElementById("taskList").appendChild(li);
+    document.getElementById("taskInput").value = "";
+  });
+
+  // Feedback Wall
+  document.getElementById("feedbackForm").addEventListener("submit", function(e) {
+    e.preventDefault();
+    let feedback = document.getElementById("feedbackInput").value;
+    let card = document.createElement("div");
+    card.className = "card p-2 mb-2";
+    card.innerHTML = "<p class='mb-0'>" + feedback + "</p>";
+    document.getElementById("feedbackList").prepend(card);
+    document.getElementById("feedbackInput").value = "";
+  });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Top IT Companies</title>
+  <style>
+    body {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background: rgb(248, 249, 250); /* #f8f9fa */
+      font-family: Arial, sans-serif;
+    }
+
+    .container {
+      width: 350px;
+      padding: 20px;
+      background: rgb(255, 255, 255); 
+      border-radius: 10px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+
+    .title {
+      background: rgb(0, 115, 230);
+      color: rgb(255, 255, 255); 
+      font-weight: bold;
+      padding: 8px 12px;
+      border-radius: 5px;
+      margin-bottom: 15px;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    ul li {
+      background: rgb(241, 241, 241); 
+      padding: 12px;
+      margin: 8px 0;
+      border-radius: 6px;
+      border-left: 5px solid rgb(0, 115, 230); 
+      transition: 0.3s;
+    }
+
+    ul li:hover {
+      background: rgb(230, 240, 255); 
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2 class="title">TOP 5 IT companies</h2>
+    <ul>
+      <li class="list-items">Cognizant</li>
+      <li class="list-items">ZoHo</li>
+      <li class="list-items">Netflix</li>
+      <li class="list-items">Google</li>
+      <li class="list-items">Amazon</li>
+    </ul>
+  </div>
+    <div class="container">
+    <h2 class="title">TOP 5 IT companies</h2>
+    <ul>
+      <li class="list-items">Cognizant</li>
+      <li class="list-items">ZoHo</li>
+      <li class="list-items">Netflix</li>
+      <li class="list-items">Google</li>
+      <li class="list-items">Amazon</li>
+    </ul>
+  </div>
+</body>
+<script>
+    const title=document.getElementById('title');
+    console.log(title);
+
+    const title1=document.getElementsByClassName('list-items');
+    console.log(title1);
+
+    const title2=document.getElementsByName('li');
+    console.log(title2);
+
+    const title3=document.querySelector('div');
+    console.log(title3);
+
+    const title4=document.querySelectorAll('div');
+    console.log(title4);
+
+</script>
+</html>

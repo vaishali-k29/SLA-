@@ -1,0 +1,10 @@
+
+.box{
+    background-color: aqua;
+    color: aliceblue;
+    display: block;
+    height: 200px;
+    width: 300px;
+    margin: auto;
+}
+

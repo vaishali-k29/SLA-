@@ -1,0 +1,27 @@
+body{
+    margin-top: 70px;
+}
+body::before{
+    content: "xs";
+    color: aliceblue;
+    font-size: 30px;
+    position: fixed;
+    font-weight: bold;
+    top: 0;
+    left: 0;
+}
+@media (min-width:576px){
+    body::before{
+        content: "SM";
+    }
+}
+@media (min-width:768px){
+    body::before{
+        content: "MD";
+    }
+}
+@media (min-width:992px){
+    body::before{
+        content: "LG";
+    }
+}

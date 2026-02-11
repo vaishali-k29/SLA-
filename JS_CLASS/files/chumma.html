@@ -1,0 +1,385 @@
+<!-- <html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>set3 practice</title>
+  <style>
+    /* .highlight{
+      background-color: aliceblue;
+      color: purple;
+      font-weight: bold;
+    } */
+
+    /* .liked{
+      background-color: purple;
+      color: white;
+    } */
+
+    /* .section{
+      display:none;
+      margin-top:10px;
+      padding: 10px;
+      background-color: blue;
+    } */
+
+    /* .section{
+      display: none;
+      padding: 10px;
+      margin-top: 10px;
+      background-color: aliceblue;
+    } */
+
+    /* .card{
+      width: 200px;
+      height: 150px;
+      background-color: gray;
+      padding: 20px;
+      margin: 20px;
+      text-align: center;
+      border-radius: 10px;
+    }
+    button.disabled{
+      background-color: aliceblue;
+      cursor: not-allowed;
+    } */
+
+    /* .mybutton{
+      padding: 10px 20px;
+      background-color: lightblue;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      color: white;
+    } */
+
+    
+  </style>
+</head>
+
+<!-- <body>
+  <form action="" name="myform" method="post" onsubmit=" return funcemail()">
+    EMAIL: <input type="text" name="email"> <br><br>
+    PASSWORD:  <input type="password" name="password"> <br><br>
+    <button type="submit">submit</button>
+  </form>
+</body>
+<script>
+  function funcemail(){
+  var email=document.myform.email.value ;
+  var password=document.myform.password.value ;
+
+    if(email===null || email==""){
+      alert("Email should not be empty");
+      return false;
+    }
+    else if(password.length<8){
+      alert("password should contain 8 characters");
+      return false;
+    }
+    return true;
+  }
+</script> -->
+
+
+<!-- <body>
+  <p id="mypara">this is paragraph</p>
+  <button onclick="return togglepara()">toggle paragraph</button>
+</body>
+<script>
+  function togglepara(){
+    var para=document.getElementById("mypara");
+    if(para.style.display==="none"){
+      para.style.display="block"
+    }
+    else{
+      para.style.display="none"
+    }
+  }
+</script> -->
+
+<!-- <body>
+  <p id="mypara"> this is a paragraph</p>
+  <button onclick="togglepara()"> toggle para</button>
+</body>
+<script>
+  function togglepara(){
+    var element=document.getElementById("mypara");
+    element.classList.toggle("highlight");
+  }
+</script> -->
+
+<!-- <body>
+  <button onclick="showalert()">click me</button>
+</body>
+<script>
+  function showalert(){
+    alert("button is clicked");
+  }
+</script> -->
+
+<!-- <body>
+  <button id="myid" onclick="showcount()">like(0)</button>
+</body>
+<script>
+   var liked=false;
+    var count=0;
+  function showcount(){
+      if(!liked){
+        count++;
+        var btn=document.getElementById("myid");
+        btn.innerText="like(" + count +")";
+        btn.classList.add("liked");
+        liked=true;
+      }
+    } 
+</script>  -->
+
+  <!-- <body>
+    <button id="myid" onclick="showcount()">like(0)</button>
+  </body>
+  <script>
+    var liked=false;
+    var count=0;
+    function showcount(){
+      if(!liked){
+        count++;
+    var btn=document.getElementById("myid");
+    btn.innerText="like("+count+")";
+    btn.classList.add("liked");
+    liked=true;
+    }
+  }
+  </script> -->
+
+  <!-- <body>
+    <button id="mybtn" >click me</button>
+  </body>
+  <script>
+    var button=document.getElementById("mybtn");
+    button.addEventListener("click",function(){
+      alert("button was clicked");
+    })
+  </script> -->
+<!-- 
+  <body>
+    <p id="myid">id para</p>
+  </body>
+  <script>
+    var id=document.getElementById("myid");
+    console.log(id);
+  </script> -->
+
+<!-- <body>
+  <button onclick="showhide()">showhide</button>
+  <div class="section" id="mysection">
+    <p>this section can be shown hidden</p>
+  </div>
+</body>
+<script>
+  function showhide(){
+    var sec=document.getElementById("mysection");
+    if(sec.style.display==="none"){
+      sec.style.display="block"
+    }
+    else{
+      sec.style.display="none";
+    }
+  }
+</script> -->
+
+<!-- <body>
+  <div class="card" id="mycard">this is a card</div>
+  <button onclick="changecolor()">change color</button>
+</body>
+<script>
+  function changecolor(){
+    var change=document.getElementById("mycard");
+    change.style.background="green";
+  }
+</script> -->
+
+<!-- <body>
+  <div class="card" id="mycard">this is a card</div>
+  <button onclick="addtocart()" id="cart">change color</button>
+</body>
+<script>
+  function addtocart(){
+    var change=document.getElementById("cart");
+    change.innerText="Added To Cart";
+  }
+</script> -->
+
+<!-- <body>
+  <div class="card" id="mycard">this is a card</div>
+  <button onclick="addtocart()" id="cart">change color</button>
+</body>
+<script>
+  var btn=document.getElementById("cart");
+  btn.disabled=true;
+</script> -->
+
+<!-- <body>
+  <button class="mybutton" id="mybtn">Hover me</button>
+</body>
+<script>
+  var btn=document.getElementById("mybtn");
+  btn.addEventListener("mouseover",function(){
+    btn.style.background="blue";
+  });
+</script> -->
+
+
+<!-- <body>
+  <h2>students marks</h2>
+  <ul id="studentlist"></ul>
+</body>
+<script>
+  const students=[{name:"vaishu",rollno:117,marks:90},
+{name: "arjun", rollno: 101, marks: 85},
+{name: "meera", rollno: 102, marks: 78},
+{name: "rohan", rollno: 103, marks: 92},
+{name: "sanya", rollno: 104, marks: 88},
+{name: "krishna", rollno: 105, marks: 81},
+{name: "tanya", rollno: 106, marks: 95},
+{name: "naman", rollno: 107, marks: 74},
+{name: "isha", rollno: 108, marks: 89},
+{name: "vivek", rollno: 109, marks: 83},
+{name: "anya", rollno: 110, marks: 91}
+];
+console.log(students);
+// students.forEach(s => {
+//   console.log(s.name,s.rollno,s.marks)
+// });
+
+// var passed=students.filter(s=>s.marks >=40);
+// console.log(passed);
+
+// const sum=students.reduce((sum,s)=>sum+s.marks,0);
+// const avg=sum/students.length;
+// console.log(avg);
+
+// Sort students by marks in ascending order
+// students.sort((a, b) => a.marks - b.marks);
+// students.forEach(s => console.log(s.name, s.marks));
+// If you want descending order:
+// students.sort((a, b) => b.marks - a.marks);
+// students.forEach(s => console.log(s.name, s.marks));
+
+// var toppers=students.filter(s=>s.marks >80);
+// console.log(toppers);
+
+// const passedcount=students.filter(s=>s.marks>=40).length;
+// const failedcount=students.filter(s=>s.marks<40).length;
+// console.log("passed:",passedcount,"failed:",failedcount);
+
+// const list = document.getElementById("studentlist");
+// students.forEach(function(s) {
+//   const li = document.createElement("li");
+//   li.textContent = s.name + ": " + s.marks; // Use textContent
+//   if (s.marks > 80) {
+//     li.style.color = "lightblue"; // Highlight top scores
+//   }
+//   list.appendChild(li); // Use appendChild
+// });
+
+</script>
+</html> -->
+
+ -->
+
+ <html lang="en">
+ <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+ </head>
+ <style>
+  /* .sidebar{
+    position: fixed; 
+  left: 0;
+  top: 0;
+  width: 150px;
+  height: 100%;
+  background: gray;
+  color: white;
+  padding: 10px;
+  }
+  .content{
+  margin-left: 160px; 
+  padding: 10px;
+  } */
+
+    #mydiv {
+      width: 200px;
+      height: 100px;
+      background-color: lightgreen;
+      padding: 20px;
+      margin: 20px 0;
+    }
+ </style>
+
+ <!-- <body>
+    <div class="sidebar">
+  <h3>Menu</h3>
+  <p>Home</p>
+  <p>About</p>
+  <p>Contact</p>
+</div>
+
+<div class="content">
+  <h2>Main Page</h2>
+  <p>Scroll down and sidebar stays fixed!</p>
+</div>
+ </body> -->
+
+ <!-- <body>
+  <button id="myid" class="btn" onclick="togglediv()">click me</button>
+  <div id="mydiv">this is div</div>
+ </body>
+ <script>
+  function togglediv(){
+    var toggle=document.getElementById("mydiv");
+  if(toggle.style.display==="none"){
+    toggle.style.display="block";
+  }
+  else{
+    toggle.style.display="none";
+  }
+  }
+ </script> -->
+
+
+<!-- <body>
+ <form action="">
+  Name: <input type="text" id="name">
+  Email:<input type="email" id="email">
+  <button type="button" onclick="getvalues()">submit</button>
+ </form>
+</body>
+<script>
+  function getvalues(){
+    var name=document.getElementById("name").value;
+    var email=document.getElementById("email").value;
+    alert("Name:"+name+"\nEmail:"+email);
+  }
+</script> -->
+
+<!-- <body>
+  <button id="subbtn" onclick="subscbtn()">subscribe</button>
+</body>
+<script>
+  function subscbtn(){
+    var btn=document.getElementById("subbtn");
+    btn.innerText="subscribed";
+     btn.disabled=true;
+     console.log("user subscribed!!");
+  } -->
+
+  <body class="highllightmode()">
+    <button id="themebtn" onclick="toggletheme()">
+
+    </button>
+    
+  </body>
+</script>
+ </html>

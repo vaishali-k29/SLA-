@@ -1,0 +1,12 @@
+
+.box{
+    background-color: bisque;
+    color: black;
+    width:200px;
+    margin: 10px;
+    padding:20px;
+    text-align: center;
+    display: inline-block ;
+    justify-content: center;
+    display: flex;
+}

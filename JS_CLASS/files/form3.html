@@ -1,0 +1,42 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<script>
+    function contact(){
+        var name=document.form.name.value
+        var password=document.form.password.value
+        var contact=document.form.number.value
+
+        if(name=="null" || name==""){
+            alert("fill the name");
+            return false;
+        }
+        else if(password.length<8){
+            alert("password should contain 9 character");
+            return false;
+        }
+        else if(contact.length !=10){
+            alert("invalid number");
+            return false;
+        }
+        return true;
+    }
+</script>
+<body>
+    <form action="" method="post" name="form" onsubmit="return contact()">
+        NAME <input type="text" name="name"><br><br>
+        PASSWORD<input type="password" name="password"><br><br>
+        CONTACT <input type="tel" name="number"><br><br>
+        <button>submit</button>
+
+    </form>
+</body>
+</html>
+
+<!-- 
+number validation
+ph no<10
+phn must not be empty -->

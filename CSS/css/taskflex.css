@@ -1,0 +1,24 @@
+body{
+    height:100vh;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color: whitesmoke;
+    gap:10px;
+    flex-direction: row;
+}
+
+.box{
+    background-color: blanchedalmond;
+    color: rgb(122, 57, 57);
+    height:200px;
+    width:400px;
+    padding: 10px;
+    margin: 0px;
+    border: 4px solid black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+
+}

@@ -1,0 +1,24 @@
+.sk{
+    background-color: rgb(152, 83, 83);
+    width:auto;
+    padding: 20px;
+    display: flex;
+    gap: 15px;
+    color: black;
+    justify-content: space-evenly;
+}
+.pic{
+    width: 700px;
+    height: 300px;
+    border-radius: 30px;
+    
+}
+.second a{
+    color: rgb(44, 43, 43);
+    width: 50px;
+    background-color:antiquewhite;
+    padding: 10px;
+    font-size: 15px;
+    margin-top: 20px;
+    border-radius: 20px;
+}

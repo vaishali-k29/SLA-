@@ -1,0 +1,119 @@
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JS-Practice</title>
+</head>
+<body>
+    <form action="" name="myform" method="post" onsubmit="return func()">
+        pass1 <input type="tel" name="pass1"><br>
+        <button>submit</button>
+    </form>
+</body>
+<script>
+    //1.declare a variable with let and const with example
+    let name="vaishu";
+    console.log(name);
+    const year=2004;
+    console.log(year);
+
+    //2.difference between == and === with example
+    let a=16;
+    let b=16;
+    if(a==b){
+        console.log("values are equal");
+    }
+    else{
+        console.log("values are  not equal");
+    }
+    let Name="vaishu";
+    let Age=21;
+    if(Name===Age){
+        console.log("values and datatypes are same");
+    } 
+    else{
+        console.log("values and datatypes are not same")
+    }
+   
+
+    //3.how will you declare your control statement
+    let marks=80;
+    if(marks>=50){
+        console.log("you passed the exam");
+    }
+    else{
+        console.log("you failed the exam")
+    }
+
+    //4.do a program of calculator with arithmetic operator
+    let n1=prompt("enter the first value");
+    n1=Number(n1);
+    console.log(n1);
+    let n2=prompt("enter the second value");
+    n2=Number(n2);
+    console.log(n2);
+    let operator=prompt("enter the operator");
+    switch(operator){
+        case "+":
+        console.log(n1+n2);
+        break;
+
+        case "-":
+        console.log(n1-n2);
+        break;
+
+        case "*":
+        console.log(n1*n3);
+        break;
+
+        case "/":
+        console.log(n1/n4);
+        break;
+    }
+
+
+    //5.difference between return keyword and function call with example
+    function find(a1,b1){
+    return a1+b1;
+    }
+    let a1=10;
+    let b1=20;
+    console.log(find(a1,b1));
+
+    
+    //6.differentiate onsubmit and onclick html events
+    //onclick:Runs when you click a button (or any clickable element).
+    //onsubmit:Runs when you submit a form (usually by clicking the submit button or pressing Enter).
+
+
+    //7.validate a password lenghth must have above 9 characters with html embedded with script
+    function func(){
+     var password1=document.myform.pass1.value
+     if(password1.length <= 9){
+        alert("must contain 9 values");
+     }
+     else{
+        return true;
+     }
+    }
+
+    //8.syntax for for loop print "artificial" string
+    let k="artificial"
+    for(let  i=0;i<k.length;i++){
+        console.log(k[i]);
+    }
+
+    //9.reverse a for loop from 50 to 1
+    for(let j=50;j>=0;j--){
+        console.log(j);
+    }
+
+    //10.give some example datatypes 
+    let v="vaishu";
+    console.log(typeof v);
+    let s=16;
+    console.log(typeof s);
+
+</script>
+</html>

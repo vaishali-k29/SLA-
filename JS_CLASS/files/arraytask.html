@@ -1,0 +1,68 @@
+<!-- 
+const cur_list=['demo',false,'content',45,99,2.5,true,'45','task','false'] 
+1,remove duplicate values 
+2,append the values in the index position 3.
+3,remove the element value at the end. 
+4,add the values inbetween [3-5] color,green,blue 
+5,add the value at the beginning of the list 2954.
+6,concat two array list 
+7,add new object values and print object values with nested array
+-->
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Array task</title>
+</head>
+<body>
+    
+</body>
+<script>
+    const cur_list=['demo',false,'content',45,99,2.5,true,'45','task','false']
+    //1.remove duplicate values
+    // cur_list=[...new set(cur_list)];
+    // console.log(cur_list);
+    //error
+    
+    //2.append the values in the index position 3.
+    // cur_list.splice(3,1,29);
+    // console.log(cur_list);
+
+    //3.remove the element value at the end. 
+    // cur_list.pop();
+    // console.log(cur_list)
+
+    //4.add the values inbetween [3-5] color,green,blue 
+    // cur_list.splice(2,0,"color","green","blue");
+    // console.log(cur_list)
+
+    //5.add the value at the beginning of the list 2954.
+    // cur_list.unshift(2954);
+    // console.log(cur_list);
+
+    //6.concat two array list
+    // const lists1=["php","apple","sandy",21,"vaishu",22];
+    // console.log(cur_list + lists1);
+    
+    //7.add new object values and print object values with nested array
+    // cur_list.splice(10,0,[11,22,34,45]);
+    // console.log(cur_list[10]);
+    
+function isPalindrome(str) {
+  let reversed = "level";
+  for (let i = str.length - 1; i >= 0; i--) {
+    reversed += str[i];
+  }
+  return str === reversed;
+}
+console.log(isPalindrome());
+// // Example
+// console.log(isPalindrome("level")); // true
+// console.log(isPalindrome("world")); // false
+
+
+
+    
+</script>
+</html>
